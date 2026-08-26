@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Copyright OpenSearch Contributors
+# SPDX-License-Identifier: Apache-2.0
+
 set -e
 
 BROWSER_DIR=`dirname $(realpath $0)` && cd $BROWSER_DIR

@@ -1,3 +1,8 @@
+/*
+ * Copyright OpenSearch Contributors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
 // type definitions for custom commands like "createDefaultTodos"
 /// <reference types="cypress" />
 
